@@ -1,0 +1,42 @@
+{
+    "_comment": "Owner resolution data. speakerAliases fixes Fathom display names. members[].keywords drive fallback assignment when no name is mentioned.",
+  
+    "speakerAliases": {
+      "nature's Life": "Naimal Arain",
+      "natureslife101@gmail.com": "Naimal Arain"
+    },
+  
+    "members": [
+      {
+        "name": "Naimal Arain",
+        "aliases": ["Naimal", "naimal"],
+        "trelloId": "REPLACE_WITH_TRELLO_MEMBER_ID",
+        "keywords": [
+          "invoice",
+          "documentation",
+          "docs",
+          "frontend",
+          "react",
+          "next.js",
+          "typescript",
+          "ui"
+        ]
+      },
+      {
+        "name": "Natalia Arain",
+        "aliases": ["Natalia", "natalia", "Natalya"],
+        "trelloId": "REPLACE_WITH_TRELLO_MEMBER_ID",
+        "keywords": [
+          "payout",
+          "compensation",
+          "regression",
+          "testing",
+          "backend",
+          "permissions",
+          "review screen"
+        ]
+      }
+    ],
+  
+    "unassignedLabel": "Unassigned"
+  }
