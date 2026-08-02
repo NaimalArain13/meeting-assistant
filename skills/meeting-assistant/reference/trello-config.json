@@ -1,0 +1,12 @@
+{
+  "_comment": "Trello board topology for Milestone 3. IDs captured 2026-08-02. Card dedupe uses a stable marker of the form [ma:<recording_id>:<index>] embedded in the card description — never card-title matching, because titles are LLM-generated and reworded between runs.",
+  "boardId": "6a6f5ab88895c5677700b973",
+  "boardUrl": "https://trello.com/b/9yPF6FwB",
+  "lists": {
+    "todo": "6a6f680c859d33e2936d3e33",
+    "inProgress": "6a6f6813ec1248ecba54744d",
+    "done": "6a6f681636a0d9cb5bb0bb7e"
+  },
+  "defaultListId": "6a6f680c859d33e2936d3e33",
+  "markerPrefix": "ma"
+}
